@@ -125,7 +125,7 @@ Three curated sequences for the most common starting points. Each repo builds on
 </details>
 
 <details open>
-<summary><strong>Machine Learning & Deep Learning</strong> &nbsp;·&nbsp; 13 repos</summary>
+<summary><strong>Machine Learning & Deep Learning</strong> &nbsp;·&nbsp; 14 repos</summary>
 
 <br>
 
@@ -227,6 +227,13 @@ Three curated sequences for the most common starting points. Each repo builds on
   <td>INT</td>
   <td>Python, pandas, scikit-learn</td>
   <td><kbd>synthetic data</kbd> <kbd>classification</kbd> <kbd>regression</kbd> <kbd>clustering</kbd> <kbd>pandas</kbd></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/ehcastroh-teach/Tokenization_Text_to_Numbers">Tokenization_Text_to_Numbers</a></td>
+  <td>Build byte pair encoding by hand, then compare tiktoken, Hugging Face tokenizers and SentencePiece on token cost and context limits</td>
+  <td>INT</td>
+  <td>Python basics</td>
+  <td><kbd>tokenization</kbd> <kbd>bpe</kbd> <kbd>tiktoken</kbd> <kbd>sentencepiece</kbd> <kbd>llm</kbd></td>
 </tr>
 </table>
 
