@@ -29,7 +29,7 @@ Three curated sequences for the most common starting points. Each repo builds on
 `NumPy_Introduction` → `Pandas_Data_Analysis` → `Linear_Regression` → `Logistic_Regression` → `Precision_Recall` → `Ensemble_Models`
 
 **Building LLM applications**
-`MCP_ArXiv_Chatbot` → `EDD_Agent_Evals` → `Local_Llama` → Resources: [Prompt Engineering](Resources/Agent%20Best%20Practices/01-prompt-engineering.md), [Tools](Resources/Agent%20Best%20Practices/02-tools.md), [MCP](Resources/Agent%20Best%20Practices/06-mcp.md)
+`Tokenization_Text_to_Numbers` → `Local_Llama` → Resources: [Prompt Engineering](Resources/Agent%20Best%20Practices/01-prompt-engineering.md), [Tools](Resources/Agent%20Best%20Practices/02-tools.md), [MCP](Resources/Agent%20Best%20Practices/06-mcp.md)
 
 **Learning R for data analysis**
 `Forecasting_Using_R` → `Price_Prediction_Using_R`
@@ -387,8 +387,8 @@ Reference documents that support the material across repos. Grouped by category;
 
 Every repo in this org follows the same shape so that a learner who has completed one can navigate the next without hunting.
 
-- **Naming** - repos use `Topic_Snake_Case` with capitalized words separated by underscores (e.g. `NumPy_Introduction`, `MCP_ArXiv_Chatbot`, `Ludwig_Regression_and_Classification`). No hyphens in repo names or filenames.
-- **File naming** - notebooks, scripts, and datasets inside a repo use `lowercase_snake_case` (e.g. `01_intro_numerical_analysis_using_numpy.ipynb`, `arxiv_chatbot.py`). Sequential material carries a numeric prefix (`01_`, `02_`, `03_`) matching the README's suggested reading order.
+- **Naming** - repos use `Topic_Snake_Case` with capitalized words separated by underscores (e.g. `NumPy_Introduction`, `Tokenization_Text_to_Numbers`, `Ludwig_Regression_and_Classification`). No hyphens in repo names or filenames.
+- **File naming** - notebooks, scripts, and datasets inside a repo use `lowercase_snake_case` (e.g. `01_intro_numerical_analysis_using_numpy.ipynb`, `check_dependencies.py`). Sequential material carries a numeric prefix (`01_`, `02_`, `03_`) matching the README's suggested reading order.
 - **Structure** - most notebook-based repos include:
   - Numbered `.ipynb` files at the root - the lesson notebooks
   - `homework/` - paired homework notebooks with hints and solutions, offline-runnable
