@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="images/thumbnails/ehcastroh_teach_banner_hero.png" alt="ehcastroh-teach: runnable lessons for AI, Machine Learning, and Data Science" width="800"/>
+  <img src="images/thumbnails/ehcastroh_teach_banner_hero.png" alt="ehcastroh-teach: open-source lessons on AI, Machine Learning, and Data Science" width="800"/>
 </div>
 
 # Learning Paths for AI, Machine Learning, and Data Science
