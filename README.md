@@ -1,12 +1,14 @@
-<div align="center">
-  <img src="images/thumbnails/ehcastroh_teach_banner_hero.png" alt="ehcastroh-teach: open-source lessons on AI, Machine Learning, and Data Science" width="800"/>
-</div>
+<p align="center">
+  <img src="images/thumbnails/ehcastroh_teach_hero.png" alt="ehcastroh-teach - runnable lessons for AI, machine learning, and data systems" width="800"/>
+</p>
 
-# Learning Paths for AI, Machine Learning, and Data Science
+# ehcastroh-teach
 
-<sub><strong>ehcastroh-teach</strong> · publish-quality, self-contained tutorials for people learning on their own</sub>
+**Runnable lessons for AI, machine learning, and data systems.**
 
-Every repo bundles lesson notebooks, paired homework with hints and solutions, and a runnable reference implementation. Pick a path below, or browse the index by track.
+- **Read** notebooks on GitHub with no install.
+- **Run** them locally by following each repo's setup.
+- **Practice** with paired homework and solutions.
 
 ---
 
@@ -28,10 +30,10 @@ Each path is a sequence: every repo builds on the previous one.
 
 **Also available:** learning R for data analysis: `Forecasting_Using_R` → `Price_Prediction_Using_R`. Practicing for an ML interview: `Story_Based_E2E_Interview_Prep` → `Hypothesis_Based_E2E_Interview_Prep`. LLM application resources: [Prompt Engineering](Resources/Agent%20Best%20Practices/01-prompt-engineering.md), [Tools](Resources/Agent%20Best%20Practices/02-tools.md), [MCP](Resources/Agent%20Best%20Practices/06-mcp.md).
 
-**Use the materials two ways**
+**Read or run**
 
-- **Read mode:** open the notebooks and READMEs on GitHub. Nothing to install.
-- **Run mode:** clone or download a repo and follow its setup instructions.
+- **Read mode:** start with the first repo in a path and open its notebooks on GitHub.
+- **Run mode:** clone or download a repo (no Git? see the ZIP links below), then follow its README.
 
 ---
 
