@@ -13,9 +13,9 @@ Every repo bundles lesson notebooks, paired homework with hints and solutions, a
 ## Getting started
 
 1. **Pick a suggested path** or browse the index below for the topic you want.
-2. Each repo's README covers prerequisites, setup, and a suggested reading order.
-3. Notebooks run top-to-bottom from a clean environment using the provided `requirements.txt` (or `environment.yml`).
-4. Homework notebooks are offline-runnable - no API key required - so you can practice before installing anything heavy.
+2. Read notebooks on GitHub without installing anything, then use each repo's README when you want to run them locally.
+3. Most current Python repos use `uv sync --frozen` followed by `uv run jupyter lab`. Some also support `nix develop` for Nix users.
+4. R repos have their own setup instructions. API keys are never stored in repos, and some AI repos can run in dry-run mode without keys.
 
 **Level key:** `BEG` = no library prerequisites, `INT` = requires prior library or domain knowledge, `ADV` = requires significant knowledge across multiple areas.
 
@@ -395,7 +395,8 @@ Every repo in this org follows the same shape so that a learner who has complete
   - `examples/` (where applicable) - production-shaped variants of the reference code
   - `assets/` or `images/` - diagrams, thumbnails, and figures used inside the notebooks
   - `README.md` - overview, learning objectives, file dictionary, walkthrough, run instructions, glossary, credits, contact
-- **Environments** - Python repos ship a `requirements.txt`; R repos ship an `renv.lock` or an equivalent setup note.
+- **Environments** - Python repos document their own local setup in their README. Most current repos use `pyproject.toml`, `uv.lock`, and `uv sync --frozen`; some also include `flake.nix` or `.python-version` for repeatable development. R repos have their own setup notes.
+- **Secrets** - API keys are never stored in repos. Some AI repos include dry-run examples that work without keys.
 - **Licensing** - teaching content is shared under an open license per-repo (see individual `LICENSE` files); check before reuse or redistribution.
 
 Some repos are setup and infrastructure guides rather than notebook collections. They follow the same README conventions but ship reference config files in place of notebooks and homework. `Herdr_AI_Dev_Environment` and `Local_Llama` are the current examples.
