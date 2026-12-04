@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="images/thumbnails/ehcastroh_teach_banner_flowers_sparse.png" alt="ehcastroh-teach landing" width="800"/>
+  <img src="images/thumbnails/ehcastroh_teach_banner_hero.png" alt="ehcastroh-teach: runnable lessons for AI, Machine Learning, and Data Science" width="800"/>
 </div>
 
 # Learning Paths for AI, Machine Learning, and Data Science
@@ -404,16 +404,14 @@ Some repos are setup and infrastructure guides rather than notebook collections.
 
 ## Contact and feedback
 
-These materials are actively maintained. Bug reports and suggestions belong on the relevant repository's issue tracker. For anything about the organization itself - new topics, collaboration, general feedback - reach out via LinkedIn or GitHub below.
+These materials are actively maintained. Bug reports and suggestions belong on the relevant repository's issue tracker. For anything about the organization itself - new topics, collaboration, general feedback - reach out via contact@ehcastroh.me
 
 <div align="center">
   <img src="images/thumbnails/ehcastroh_teach_banner_flower.png" alt="ehcastroh" width="90" style="border-radius: 50%;" />
 
-  <sub>ehcastroh</sub>
-
-  <a href="https://github.com/ehcastroh">GitHub</a> · <a href="https://www.linkedin.com/in/ehcastroh/">LinkedIn</a>
+  <a href="https://www.ehcastroh.me">ehcastroh.me</a> · <a href="https://www.linkedin.com/in/ehcastroh/">LinkedIn</a>
 </div>
 
 <br>
 
-<sub>Last updated: 2026-09-02</sub>
+<sub>Last updated: 2026-12-03</sub>
