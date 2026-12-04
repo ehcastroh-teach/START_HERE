@@ -419,9 +419,15 @@ Every repo in this org follows the same shape so that a learner who has complete
   - `README.md` - overview, learning objectives, file dictionary, walkthrough, run instructions, glossary, credits, contact
 - **Environments** - Python repos document their own local setup in their README. Most current repos use `pyproject.toml`, `uv.lock`, and `uv sync --frozen`; some also include `flake.nix` or `.python-version` for repeatable development. R repos have their own setup notes.
 - **Secrets** - API keys are never stored in repos. Some AI repos include dry-run examples that work without keys.
-- **Licensing** - teaching content is shared under an open license per-repo (see individual `LICENSE` files); check before reuse or redistribution.
+- **Licensing** - Code is licensed under MIT and teaching text, diagrams and images under CC BY 4.0. See `LICENSE` and `LICENSE-CONTENT` in each licensed repo. Third-party data and materials stay under their original terms, noted in each repo's Credits.
 
 Some repos are setup and infrastructure guides rather than notebook collections. They follow the same README conventions but ship reference config files in place of notebooks and homework. `Herdr_AI_Dev_Environment` and `Local_Llama` are the current examples.
+
+---
+
+## License
+
+Code is licensed under MIT (see `LICENSE`). Lesson text, diagrams and images are licensed under CC BY 4.0 (see `LICENSE-CONTENT`). Third-party data and materials stay under their original terms, noted in Credits.
 
 ---
 
