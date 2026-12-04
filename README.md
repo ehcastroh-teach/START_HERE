@@ -44,6 +44,19 @@ Each path is a sequence: every repo builds on the previous one.
 
 **Level key:** `BEG` = no library prerequisites, `INT` = requires prior library or domain knowledge, `ADV` = requires significant knowledge across multiple areas.
 
+### Don't use Git?
+
+You can read notebooks directly on GitHub. To download a repo, open it and use **Code -> Download ZIP**. For a direct download of any repo, use `https://codeload.github.com/ehcastroh-teach/<Repo_Name>/zip/refs/heads/main`. Featured repos:
+
+| Repo | Direct ZIP |
+|---|---|
+| START_HERE | [Download](https://codeload.github.com/ehcastroh-teach/START_HERE/zip/refs/heads/main) |
+| Tokenization_Text_to_Numbers | [Download](https://codeload.github.com/ehcastroh-teach/Tokenization_Text_to_Numbers/zip/refs/heads/main) |
+| NumPy_Introduction | [Download](https://codeload.github.com/ehcastroh-teach/NumPy_Introduction/zip/refs/heads/main) |
+| Pandas_Data_Analysis | [Download](https://codeload.github.com/ehcastroh-teach/Pandas_Data_Analysis/zip/refs/heads/main) |
+| Synthetic_Data_Generation | [Download](https://codeload.github.com/ehcastroh-teach/Synthetic_Data_Generation/zip/refs/heads/main) |
+| Customer_Onboarding_Discrete_Simulation | [Download](https://codeload.github.com/ehcastroh-teach/Customer_Onboarding_Discrete_Simulation/zip/refs/heads/main) |
+
 ---
 
 ## Index
