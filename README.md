@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="images/thumbnails/ehcastroh_teach_hero.png" alt="ehcastroh-teach - runnable lessons for AI, machine learning, and data systems" width="800"/>
+  <img src="images/thumbnails/ehcastroh_teach_hero.png" alt="ehcastroh-teach - open-source lessons on AI, machine learning, data science and engineering" width="800"/>
 </p>
 
 # ehcastroh-teach
 
-**Runnable lessons for AI, machine learning, and data systems.**
+**Open-Source Lessons on AI, Machine Learning, Data Science and Engineering.**
 
 - **Read** notebooks on GitHub with no install.
 - **Run** them locally by following each repo's setup.
