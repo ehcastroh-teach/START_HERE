@@ -10,6 +10,31 @@ Every repo bundles lesson notebooks, paired homework with hints and solutions, a
 
 ---
 
+## Start with one of these paths
+
+Each path is a sequence: every repo builds on the previous one.
+
+**1. New to Python data work**
+[`NumPy_Introduction`](https://github.com/ehcastroh-teach/NumPy_Introduction) → [`Pandas_Data_Analysis`](https://github.com/ehcastroh-teach/Pandas_Data_Analysis) → [`Linear_Regression`](https://github.com/ehcastroh-teach/Linear_Regression)
+
+**2. Machine learning foundations**
+[`Linear_Regression`](https://github.com/ehcastroh-teach/Linear_Regression) → [`Logistic_Regression`](https://github.com/ehcastroh-teach/Logistic_Regression) → [`Precision_Recall`](https://github.com/ehcastroh-teach/Precision_Recall) → [`Ensemble_Models`](https://github.com/ehcastroh-teach/Ensemble_Models)
+
+**3. AI systems and agents**
+[`Tokenization_Text_to_Numbers`](https://github.com/ehcastroh-teach/Tokenization_Text_to_Numbers) → [`Anthropic-Teach`](https://github.com/ehcastroh/Anthropic-Teach) → [`Local_Llama`](https://github.com/ehcastroh-teach/Local_Llama)
+
+**4. Applied systems and decision-making**
+[`Customer_Onboarding_Discrete_Simulation`](https://github.com/ehcastroh-teach/Customer_Onboarding_Discrete_Simulation) → [`Synthetic_Data_Generation`](https://github.com/ehcastroh-teach/Synthetic_Data_Generation) → [`Story_Based_E2E_Interview_Prep`](https://github.com/ehcastroh-teach/Story_Based_E2E_Interview_Prep)
+
+**Also available:** learning R for data analysis: `Forecasting_Using_R` → `Price_Prediction_Using_R`. Practicing for an ML interview: `Story_Based_E2E_Interview_Prep` → `Hypothesis_Based_E2E_Interview_Prep`. LLM application resources: [Prompt Engineering](Resources/Agent%20Best%20Practices/01-prompt-engineering.md), [Tools](Resources/Agent%20Best%20Practices/02-tools.md), [MCP](Resources/Agent%20Best%20Practices/06-mcp.md).
+
+**Use the materials two ways**
+
+- **Read mode:** open the notebooks and READMEs on GitHub. Nothing to install.
+- **Run mode:** clone or download a repo and follow its setup instructions.
+
+---
+
 ## Getting started
 
 1. **Pick a suggested path** or browse the index below for the topic you want.
@@ -18,24 +43,6 @@ Every repo bundles lesson notebooks, paired homework with hints and solutions, a
 4. R repos have their own setup instructions. API keys are never stored in repos, and some AI repos can run in dry-run mode without keys.
 
 **Level key:** `BEG` = no library prerequisites, `INT` = requires prior library or domain knowledge, `ADV` = requires significant knowledge across multiple areas.
-
----
-
-## Suggested paths
-
-Three curated sequences for the most common starting points. Each repo builds on the previous.
-
-**New to Python data work**
-`NumPy_Introduction` → `Pandas_Data_Analysis` → `Linear_Regression` → `Logistic_Regression` → `Precision_Recall` → `Ensemble_Models`
-
-**Building LLM applications**
-`Tokenization_Text_to_Numbers` → `Local_Llama` → Resources: [Prompt Engineering](Resources/Agent%20Best%20Practices/01-prompt-engineering.md), [Tools](Resources/Agent%20Best%20Practices/02-tools.md), [MCP](Resources/Agent%20Best%20Practices/06-mcp.md)
-
-**Learning R for data analysis**
-`Forecasting_Using_R` → `Price_Prediction_Using_R`
-
-**Practicing for an ML interview**
-`Story_Based_E2E_Interview_Prep` → `Hypothesis_Based_E2E_Interview_Prep`
 
 ---
 
